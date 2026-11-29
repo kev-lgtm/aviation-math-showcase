@@ -6,7 +6,7 @@
 <title>Where Math Lands — Student Projects</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --blue-deep: #0F2444;
@@ -43,6 +43,27 @@
   a { color: inherit; }
 
   .frame { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+
+  /* ---------- MOTTO BAND ---------- */
+
+  .motto { padding-top: 32px; padding-bottom: 0; }
+
+  .motto p {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(23px, 3.2vw, 35px);
+    line-height: 1.24;
+    letter-spacing: 0.005em;
+    text-wrap: balance;
+    color: #E6B86A; /* Champagne gold */
+  }
+
+  .motto + .hero-inner { padding-top: 32px; }
 
   /* ---------- HERO ---------- */
 
@@ -437,6 +458,9 @@
 <body>
 
   <section class="hero">
+    <div class="frame motto">
+      <p>For the Love of Teaching, Learning, and Advancing Mathematics.</p>
+    </div>
     <div class="frame hero-inner">
       <div>
         <span class="course-tag">FIRST-YEAR MATH · STUDENT PROJECTS</span>
@@ -579,7 +603,7 @@
         <p class="desc">The landing path is a straight line down to the runway. We measure how far above or below that line the plane is.</p>
         <div class="contributors">
           <span class="contrib-label">CONTRIBUTORS</span>
-          <div class="contrib-row"><span>[Student name]</span><a class="student-work" href="#" target="_blank" rel="noopener">View work ↗</a></div>
+          <div class="contrib-row"><span>Oleksii Diachuk</span><a class="student-work" href="https://docs.google.com/presentation/d/1R-vAetlya4ikpAnzGrDeY7n2IbObjpAT/edit?usp=drive_link&amp;ouid=105435892284758167503&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">View work ↗</a></div>
         </div>
       </div>
     </article>
