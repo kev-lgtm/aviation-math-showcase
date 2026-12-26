@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Where Math Lands — Student Projects</title>
+<title>Where Math Lands — Classroom & Seminar Projects</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --blue-deep: #0F2444;
@@ -453,6 +453,19 @@
     color: var(--paper);
     text-underline-offset: 3px;
   }
+
+  /* ---------- QUOTE-STYLE CARD (same as the Hilbert quote) ---------- */
+  :root{--q-surface:#FFFFFF;--q-ink:#14173A;--q-muted:#5B607F;--q-line:#D9DCEC;--q-a1:#3B3FD8;--q-a2:#E8457C}
+  @media (prefers-color-scheme: dark){:root{--q-surface:#171B38;--q-ink:#EEF0FF;--q-muted:#9AA0C4;--q-line:#262B52;--q-a1:#8C93FF;--q-a2:#FF7AA8}}
+  .qcard{display:block;position:relative;overflow:hidden;margin:36px 0 0;padding:32px 36px 32px 40px;background:var(--q-surface);border:1px solid var(--q-line);border-radius:18px;box-shadow:0 12px 30px color-mix(in srgb,var(--q-a1) 14%,transparent);color:var(--q-ink);text-decoration:none}
+  .qcard::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(120deg,var(--q-a1),var(--q-a2))}
+  .qcard::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(600px 200px at 0% 50%,color-mix(in srgb,var(--q-a1) 6%,transparent),transparent 70%)}
+  .qcard p{margin:0 0 14px;font:italic 400 clamp(1.15rem,2.6vw,1.45rem)/1.55 'IBM Plex Sans',sans-serif;max-width:52ch;color:var(--q-ink)}
+  .qcard span{display:block;font-size:.98rem;font-weight:500;color:var(--q-muted)}
+  a.qcard:hover{border-color:var(--q-a1)}
+  a:focus-visible{outline:3px solid #E8457C;outline-offset:3px}
+  .ur-title{font:700 28px/1.2 var(--font-display);margin:48px 0 14px;color:var(--paper)}
+  .ur-title + .qcard{margin-top:0}
 </style>
 </head>
 <body>
@@ -463,7 +476,7 @@
     </div>
     <div class="frame hero-inner">
       <div>
-        <span class="course-tag">FIRST-YEAR MATH · STUDENT PROJECTS</span>
+        <span class="course-tag">CLASSROOM &amp; SEMINAR PROJECTS</span>
         <h1>Where math lands</h1>
         <p class="lede">Real projects by our students. Each one uses an idea from the math course to solve something real. This set starts with flight; wherever the next one leads, it'll land here too.</p>
         <div class="hero-figures">
@@ -504,11 +517,19 @@
     </div>
   </section>
 
+  <div class="frame">
+    <h2 class="ur-title" id="undergraduate-research">Undergraduate Research</h2>
+    <a class="qcard" href="research.html">
+      <p>Undergraduate students are invited to take part in supervised study projects in mathematics and its engineering applications. Project topics will be announced soon.</p>
+      <span>Read the announcement</span>
+    </a>
+  </div>
+
   <section class="intro">
     <div class="frame">
-      <h2>Ten projects, four topics</h2>
-      <p>Each sheet below names the project, links to the full write-up in Google Drive, and lists the students who worked on it. More projects will be added here as students choose topics through the year.</p>
-      <p class="invite">Interested in a project and have a solution? You're welcome to <a href="mailto:kaveheft@gmail.com?subject=Where%20Math%20Lands%20%E2%80%94%20solution">get in touch</a> and I'll add your work here.</p>
+      <h2>Classroom &amp; seminar projects</h2>
+      <p>Course-based and seminar projects applying mathematical ideas to practical engineering questions. Each sheet links to the student write-up and identifies the contributors. These are course projects. Longer guided work is described in the Undergraduate Research section.</p>
+      <p class="invite">Have a solution or a proposal for a classroom or seminar project? Students are welcome to <a href="mailto:kaveheft@gmail.com?subject=Where%20Math%20Lands%20%E2%80%94%20student%20project">get in touch</a>.</p>
       <ul class="topic-list">
         <li>Linear Algebra</li>
         <li>Analytic Geometry</li>
